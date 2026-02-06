@@ -1,7 +1,6 @@
 # Insurance-Claim-Prediction
 Machine Learning Project for Insurance Claim Prediction
 ## 📖 Table of Contents
-
 - Project Overview
 - Business Problem
 - Project Objective
