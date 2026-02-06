@@ -1,6 +1,7 @@
 # Insurance-Claim-Prediction
 Machine Learning Project for Insurance Claim Prediction
 ## 📖 Table of Contents
+
 - Project Overview
 - Business Problem
 - Project Objective
@@ -36,6 +37,7 @@ Insurance companies face major challenges:
 - Claim prediction improves profitability
 
 ### 💡 Solution
+
 Use Machine Learning to predict claim occurrence in advance.
 
 This allows companies to:
@@ -67,6 +69,7 @@ https://drive.google.com/file/d/1jP27qqViDIM0lQw7Qthm8C7MBmSza48T/view?usp=shari
 
 
 ### Dataset Contains:
+
 The dataset includes customer and policy related features such as:
 
 - Demographic information
